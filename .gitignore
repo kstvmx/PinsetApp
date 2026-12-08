@@ -1,0 +1,42 @@
+# Gradle / Kotlin / Android Studio
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+.vscode/
+*.hprof
+*.log
+
+# Build outputs
+*.apk
+*.aab
+*.apks
+*.ap_
+*.dex
+release/
+output-metadata.json
+
+# Signing keys and secrets: never commit
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+keystore.properties
+signing.properties
+secrets.properties
+.env
+.env.*
+google-services.json
+service-account*.json
+
+# OS
+.DS_Store
+Thumbs.db

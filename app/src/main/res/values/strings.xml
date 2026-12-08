@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pinset</string>
+
+    <string name="menu_more">More</string>
+    <string name="menu_about">About</string>
+    <string name="back">Back</string>
+    <string name="search_hint">Search settings</string>
+    <string name="clear">Clear</string>
+    <string name="tab_all">All</string>
+    <string name="tab_pinned">On screen · %1$d</string>
+    <string name="pin_desc">Add to home screen</string>
+    <string name="pinned_desc">Shortcut is already on your home screen</string>
+    <string name="pinned_status">On home screen</string>
+    <string name="remove_hint">To remove a shortcut, touch and hold its icon on the home screen and choose Remove.</string>
+    <string name="pin_unsupported">Your launcher does not support pinning shortcuts</string>
+    <string name="open_failed">Could not open this</string>
+    <string name="nothing_found">Nothing found</string>
+    <plurals name="items_count">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+
+    <string name="about_title">About</string>
+    <string name="about_tagline">Android settings, one tap from your home screen</string>
+    <string name="version_fmt">Version %1$s (%2$d)</string>
+    <string name="section_contact">Contact</string>
+    <string name="write_author">Contact the author</string>
+    <string name="write_author_sub">App version and device model will be added to the email</string>
+    <string name="project_page">Project page and support</string>
+    <string name="project_page_sub">News, feedback, support the author</string>
+    <string name="rate">Rate on Google Play</string>
+    <string name="share">Share Pinset</string>
+    <string name="share_text">Pinset: shortcuts to Android settings on your home screen. %1$s</string>
+    <string name="section_legal">Legal</string>
+    <string name="privacy">Privacy policy</string>
+    <string name="licenses">Open-source licenses</string>
+    <string name="licenses_text">Pinset uses open-source components licensed under the Apache License 2.0: Kotlin, AndroidX (Core, Activity), Jetpack Compose and Material 3 for Compose, including Material Icons. License text: https://www.apache.org/licenses/LICENSE-2.0</string>
+    <string name="section_help">Help</string>
+    <string name="faq_1_q">Why is a setting missing?</string>
+    <string name="faq_1_a">Pinset shows only the settings that Android lets apps open directly. Some screens are not available to other apps, and device makers add or remove items, so the list differs between phones.</string>
+    <string name="faq_2_q">How do I remove a shortcut?</string>
+    <string name="faq_2_a">Android does not let apps remove icons from the home screen. Touch and hold the icon and choose Remove (the wording depends on your launcher).</string>
+    <string name="faq_3_q">The shortcut was not added</string>
+    <string name="faq_3_a">Your launcher may not support pinned shortcuts or may be blocking them. Check the launcher settings and the shortcut permission for Pinset (the "Pinset app settings" button below opens that page).</string>
+    <string name="faq_4_q">Where does the shortcut appear?</string>
+    <string name="faq_4_a">The launcher decides where to put a new shortcut: usually on the current or the first home screen with free space. Apps cannot choose the page or the spot. If the first screen is full, the shortcut may land on the next page, so free some space there first. Some launchers ask you to drag the icon into place.</string>
+    <string name="app_settings">Pinset app settings</string>
+    <string name="app_settings_sub">Permissions, including home-screen shortcuts</string>
+    <string name="copy_info">Copy system info</string>
+    <string name="copy_info_sub">Handy when you contact support</string>
+    <string name="copied">Copied</string>
+    <string name="section_news">What\'s new</string>
+    <string name="news_1_0">1.0: first release</string>
+    <string name="privacy_note">Pinset works offline. It collects and shares nothing.</string>
+    <string name="disclaimer">Pinset is an independent app and is not affiliated with Google, HONOR or other device makers. Android is a trademark of Google LLC.</string>
+    <string name="copyright">© %1$s %2$s</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_more">Ещё</string>
+    <string name="menu_about">О приложении</string>
+    <string name="back">Назад</string>
+    <string name="search_hint">Поиск по настройкам</string>
+    <string name="clear">Очистить</string>
+    <string name="tab_all">Все</string>
+    <string name="tab_pinned">На экране · %1$d</string>
+    <string name="pin_desc">Добавить на главный экран</string>
+    <string name="pinned_desc">Ярлык уже на главном экране</string>
+    <string name="pinned_status">На главном экране</string>
+    <string name="remove_hint">Чтобы убрать ярлык, нажмите и удерживайте значок на главном экране и выберите «Удалить».</string>
+    <string name="pin_unsupported">Ваш лаунчер не поддерживает закрепление ярлыков</string>
+    <string name="open_failed">Не удалось открыть</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <plurals name="items_count">
+        <item quantity="one">%d пункт</item>
+        <item quantity="few">%d пункта</item>
+        <item quantity="many">%d пунктов</item>
+        <item quantity="other">%d пункта</item>
+    </plurals>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_tagline">Настройки Android в одно касание с главного экрана</string>
+    <string name="version_fmt">Версия %1$s (%2$d)</string>
+    <string name="section_contact">Связь</string>
+    <string name="write_author">Написать автору</string>
+    <string name="write_author_sub">В письмо добавятся версия приложения и модель устройства</string>
+    <string name="project_page">Страница проекта и поддержка</string>
+    <string name="project_page_sub">Новости, отзывы, поддержка автора</string>
+    <string name="rate">Оценить в Google Play</string>
+    <string name="share">Поделиться Pinset</string>
+    <string name="share_text">Pinset: ярлыки настроек Android на главном экране. %1$s</string>
+    <string name="section_legal">Документы</string>
+    <string name="privacy">Политика конфиденциальности</string>
+    <string name="licenses">Лицензии открытых компонентов</string>
+    <string name="licenses_text">Pinset использует открытые компоненты, распространяемые по лицензии Apache License 2.0: Kotlin, AndroidX (Core, Activity), Jetpack Compose и Material 3 для Compose, включая Material Icons. Текст лицензии: https://www.apache.org/licenses/LICENSE-2.0</string>
+    <string name="section_help">Помощь</string>
+    <string name="faq_1_q">Почему нет какого-то пункта?</string>
+    <string name="faq_1_a">Pinset показывает только те настройки, которые Android разрешает открывать напрямую. Часть экранов недоступна сторонним приложениям, а производители телефонов добавляют и убирают пункты, поэтому список на разных устройствах отличается.</string>
+    <string name="faq_2_q">Как убрать ярлык с экрана?</string>
+    <string name="faq_2_a">Android не позволяет приложениям убирать значки с главного экрана. Нажмите и удерживайте значок и выберите «Удалить» (название пункта зависит от лаунчера).</string>
+    <string name="faq_3_q">Ярлык не добавляется</string>
+    <string name="faq_3_a">Возможно, ваш лаунчер не поддерживает закреплённые ярлыки или блокирует их. Проверьте настройки лаунчера и разрешение на ярлыки для Pinset в системных настройках приложения.</string>
+    <string name="copy_info">Скопировать сведения о системе</string>
+    <string name="copy_info_sub">Пригодится при обращении в поддержку</string>
+    <string name="copied">Скопировано</string>
+    <string name="section_news">Что нового</string>
+    <string name="news_1_0">1.0: первый выпуск</string>
+    <string name="privacy_note">Pinset работает офлайн, ничего не собирает и не передаёт.</string>
+    <string name="disclaimer">Pinset — независимое приложение и не связано с Google, HONOR и другими производителями устройств. Android — товарный знак Google LLC.</string>
+    <string name="copyright">© %1$s %2$s</string>
+</resources>

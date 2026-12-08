@@ -1,0 +1,416 @@
+[
+ {
+  "id": "network",
+  "ru": "Сеть и интернет",
+  "en": "Network & internet",
+  "children": [
+   {
+    "id": "wifi",
+    "ru": "Wi-Fi",
+    "en": "Wi-Fi",
+    "action": "android.settings.WIFI_SETTINGS"
+   },
+   {
+    "id": "bluetooth",
+    "ru": "Bluetooth",
+    "en": "Bluetooth",
+    "action": "android.settings.BLUETOOTH_SETTINGS"
+   },
+   {
+    "id": "airplane",
+    "ru": "Режим полёта",
+    "en": "Airplane mode",
+    "action": "android.settings.AIRPLANE_MODE_SETTINGS"
+   },
+   {
+    "id": "wireless",
+    "ru": "Беспроводные сети",
+    "en": "Wireless & networks",
+    "action": "android.settings.WIRELESS_SETTINGS"
+   },
+   {
+    "id": "mobile",
+    "ru": "Мобильная сеть",
+    "en": "Mobile network",
+    "action": "android.settings.NETWORK_OPERATOR_SETTINGS"
+   },
+   {
+    "id": "roaming",
+    "ru": "Роуминг данных",
+    "en": "Data roaming",
+    "action": "android.settings.DATA_ROAMING_SETTINGS"
+   },
+   {
+    "id": "datausage",
+    "ru": "Передача данных",
+    "en": "Data usage",
+    "action": "android.settings.DATA_USAGE_SETTINGS"
+   },
+   {
+    "id": "vpn",
+    "ru": "VPN",
+    "en": "VPN",
+    "action": "android.settings.VPN_SETTINGS",
+    "min": 24
+   },
+   {
+    "id": "nfc",
+    "ru": "NFC",
+    "en": "NFC",
+    "action": "android.settings.NFC_SETTINGS"
+   },
+   {
+    "id": "nfcpay",
+    "ru": "Бесконтактная оплата",
+    "en": "Contactless payments",
+    "action": "android.settings.NFC_PAYMENT_SETTINGS",
+    "min": 23
+   },
+   {
+    "id": "cast",
+    "ru": "Трансляция экрана",
+    "en": "Cast",
+    "action": "android.settings.CAST_SETTINGS"
+   },
+   {
+    "id": "panel_internet",
+    "ru": "Панель «Интернет»",
+    "en": "Internet panel",
+    "action": "android.settings.panel.action.INTERNET_CONNECTIVITY",
+    "min": 29
+   }
+  ]
+ },
+ {
+  "id": "display",
+  "ru": "Экран",
+  "en": "Display",
+  "children": [
+   {
+    "id": "display",
+    "ru": "Экран",
+    "en": "Display",
+    "action": "android.settings.DISPLAY_SETTINGS"
+   },
+   {
+    "id": "night",
+    "ru": "Защита зрения / ночной режим",
+    "en": "Night light",
+    "action": "android.settings.NIGHT_DISPLAY_SETTINGS",
+    "min": 26
+   },
+   {
+    "id": "dream",
+    "ru": "Заставка",
+    "en": "Screen saver",
+    "action": "android.settings.DREAM_SETTINGS",
+    "min": 22
+   }
+  ]
+ },
+ {
+  "id": "sound",
+  "ru": "Звук",
+  "en": "Sound",
+  "children": [
+   {
+    "id": "sound",
+    "ru": "Звук",
+    "en": "Sound",
+    "action": "android.settings.SOUND_SETTINGS"
+   },
+   {
+    "id": "dnd",
+    "ru": "Доступ к «Не беспокоить»",
+    "en": "Do Not Disturb access",
+    "action": "android.settings.NOTIFICATION_POLICY_ACCESS_SETTINGS",
+    "min": 23
+   }
+  ]
+ },
+ {
+  "id": "battery",
+  "ru": "Батарея",
+  "en": "Battery",
+  "children": [
+   {
+    "id": "saver",
+    "ru": "Режим энергосбережения",
+    "en": "Battery saver",
+    "action": "android.settings.BATTERY_SAVER_SETTINGS",
+    "min": 22
+   },
+   {
+    "id": "power_usage",
+    "ru": "Расход заряда",
+    "en": "Battery usage",
+    "action": "android.intent.action.POWER_USAGE_SUMMARY"
+   },
+   {
+    "id": "battery_opt",
+    "ru": "Оптимизация батареи",
+    "en": "Battery optimization",
+    "action": "android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS",
+    "min": 23
+   }
+  ]
+ },
+ {
+  "id": "storage",
+  "ru": "Память",
+  "en": "Storage",
+  "children": [
+   {
+    "id": "storage_int",
+    "ru": "Внутренняя память",
+    "en": "Internal storage",
+    "action": "android.settings.INTERNAL_STORAGE_SETTINGS"
+   },
+   {
+    "id": "storage_card",
+    "ru": "Карта памяти",
+    "en": "Memory card",
+    "action": "android.settings.MEMORY_CARD_SETTINGS"
+   }
+  ]
+ },
+ {
+  "id": "apps",
+  "ru": "Приложения",
+  "en": "Apps",
+  "children": [
+   {
+    "id": "apps",
+    "ru": "Приложения",
+    "en": "Apps",
+    "action": "android.settings.APPLICATION_SETTINGS"
+   },
+   {
+    "id": "apps_manage",
+    "ru": "Управление приложениями",
+    "en": "Manage apps",
+    "action": "android.settings.MANAGE_APPLICATIONS_SETTINGS"
+   },
+   {
+    "id": "apps_all",
+    "ru": "Все приложения",
+    "en": "All apps",
+    "action": "android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS",
+    "min": 9
+   },
+   {
+    "id": "apps_default",
+    "ru": "Приложения по умолчанию",
+    "en": "Default apps",
+    "action": "android.settings.MANAGE_DEFAULT_APPS_SETTINGS",
+    "min": 24
+   },
+   {
+    "id": "home",
+    "ru": "Приложение рабочего стола",
+    "en": "Home app",
+    "action": "android.settings.HOME_SETTINGS",
+    "min": 21
+   },
+   {
+    "id": "voice",
+    "ru": "Голосовой ввод",
+    "en": "Voice input",
+    "action": "android.settings.VOICE_INPUT_SETTINGS",
+    "min": 21
+   },
+   {
+    "id": "usage_access",
+    "ru": "Доступ к данным об использовании",
+    "en": "Usage access",
+    "action": "android.settings.USAGE_ACCESS_SETTINGS"
+   },
+   {
+    "id": "unknown_src",
+    "ru": "Установка неизвестных приложений",
+    "en": "Install unknown apps",
+    "action": "android.settings.MANAGE_UNKNOWN_APP_SOURCES",
+    "min": 26
+   },
+   {
+    "id": "notif_listener",
+    "ru": "Доступ к уведомлениям",
+    "en": "Notification access",
+    "action": "android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS",
+    "min": 22
+   },
+   {
+    "id": "webview",
+    "ru": "WebView",
+    "en": "WebView",
+    "action": "android.settings.WEBVIEW_SETTINGS",
+    "min": 24
+   },
+   {
+    "id": "print",
+    "ru": "Печать",
+    "en": "Printing",
+    "action": "android.settings.ACTION_PRINT_SETTINGS",
+    "min": 19
+   }
+  ]
+ },
+ {
+  "id": "security",
+  "ru": "Безопасность и конфиденциальность",
+  "en": "Security & privacy",
+  "children": [
+   {
+    "id": "security",
+    "ru": "Безопасность",
+    "en": "Security",
+    "action": "android.settings.SECURITY_SETTINGS"
+   },
+   {
+    "id": "privacy",
+    "ru": "Конфиденциальность",
+    "en": "Privacy",
+    "action": "android.settings.PRIVACY_SETTINGS"
+   },
+   {
+    "id": "location",
+    "ru": "Геолокация",
+    "en": "Location",
+    "action": "android.settings.LOCATION_SOURCE_SETTINGS"
+   },
+   {
+    "id": "biometric",
+    "ru": "Биометрия",
+    "en": "Biometrics",
+    "action": "android.settings.BIOMETRIC_ENROLL",
+    "min": 30
+   },
+   {
+    "id": "fingerprint",
+    "ru": "Отпечаток пальца",
+    "en": "Fingerprint",
+    "action": "android.settings.FINGERPRINT_ENROLL",
+    "min": 28
+   },
+   {
+    "id": "password",
+    "ru": "Пароль / блокировка экрана",
+    "en": "Screen lock",
+    "action": "android.app.action.SET_NEW_PASSWORD"
+   }
+  ]
+ },
+ {
+  "id": "accounts",
+  "ru": "Аккаунты",
+  "en": "Accounts",
+  "children": [
+   {
+    "id": "sync",
+    "ru": "Аккаунты и синхронизация",
+    "en": "Accounts & sync",
+    "action": "android.settings.SYNC_SETTINGS"
+   },
+   {
+    "id": "add_account",
+    "ru": "Добавить аккаунт",
+    "en": "Add account",
+    "action": "android.settings.ADD_ACCOUNT_SETTINGS"
+   }
+  ]
+ },
+ {
+  "id": "language",
+  "ru": "Язык, ввод и дата",
+  "en": "Language, input & date",
+  "children": [
+   {
+    "id": "locale",
+    "ru": "Язык",
+    "en": "Language",
+    "action": "android.settings.LOCALE_SETTINGS"
+   },
+   {
+    "id": "ime",
+    "ru": "Клавиатуры",
+    "en": "Keyboards",
+    "action": "android.settings.INPUT_METHOD_SETTINGS"
+   },
+   {
+    "id": "ime_subtype",
+    "ru": "Раскладки клавиатуры",
+    "en": "Keyboard layouts",
+    "action": "android.settings.INPUT_METHOD_SUBTYPE_SETTINGS"
+   },
+   {
+    "id": "dictionary",
+    "ru": "Личный словарь",
+    "en": "Personal dictionary",
+    "action": "android.settings.USER_DICTIONARY_SETTINGS"
+   },
+   {
+    "id": "hardkb",
+    "ru": "Физическая клавиатура",
+    "en": "Physical keyboard",
+    "action": "android.settings.HARD_KEYBOARD_SETTINGS"
+   },
+   {
+    "id": "date",
+    "ru": "Дата и время",
+    "en": "Date & time",
+    "action": "android.settings.DATE_SETTINGS"
+   }
+  ]
+ },
+ {
+  "id": "access",
+  "ru": "Специальные возможности",
+  "en": "Accessibility",
+  "children": [
+   {
+    "id": "a11y",
+    "ru": "Специальные возможности",
+    "en": "Accessibility",
+    "action": "android.settings.ACCESSIBILITY_SETTINGS"
+   },
+   {
+    "id": "captions",
+    "ru": "Субтитры",
+    "en": "Captions",
+    "action": "android.settings.CAPTIONING_SETTINGS",
+    "min": 19
+   }
+  ]
+ },
+ {
+  "id": "system",
+  "ru": "О телефоне и разработчикам",
+  "en": "About & developer",
+  "children": [
+   {
+    "id": "about",
+    "ru": "О телефоне",
+    "en": "About phone",
+    "action": "android.settings.DEVICE_INFO_SETTINGS"
+   },
+   {
+    "id": "regulatory",
+    "ru": "Нормативная информация",
+    "en": "Regulatory info",
+    "action": "android.settings.SHOW_REGULATORY_INFO"
+   },
+   {
+    "id": "developer",
+    "ru": "Для разработчиков",
+    "en": "Developer options",
+    "action": "android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+   },
+   {
+    "id": "settings_main",
+    "ru": "Главный экран настроек",
+    "en": "Settings home",
+    "action": "android.settings.SETTINGS"
+   }
+  ]
+ }
+]
