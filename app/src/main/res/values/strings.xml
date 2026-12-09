@@ -27,8 +27,8 @@
     <string name="section_contact">Contact</string>
     <string name="write_author">Contact the author</string>
     <string name="write_author_sub">App version and device model will be added to the email</string>
-    <string name="project_page">Project page (GitHub)</string>
-    <string name="project_page_sub">Source code, issues and feedback</string>
+    <string name="project_page">Project on GitHub</string>
+    <string name="project_page_sub">Source code, issues and Apache 2.0 license</string>
     <string name="donate">Support the author</string>
     <string name="donate_sub">Voluntary donation, opens in your browser</string>
     <string name="rate">Rate in RuStore</string>

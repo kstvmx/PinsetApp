@@ -20,5 +20,5 @@
 - compileSdk and targetSdk raised to 36 (Google Play requirement for new apps and updates since 31 Aug 2026; needs AGP 8.9.1+ and Android Studio Meerkat 2024.3.1 Patch 1 or newer).
 - Distribution: RuStore only. About screen links to the RuStore page. Release signing via keystore.properties (see RELEASE.md).
 - applicationId and package: io.github.kstvmx.pinset. Author data filled in. Optional "Support the author" row (AppInfo.DONATE_URL).
-- docs/: front matter added so GitHub Pages renders the pages; privacy policy URL is https://kstvmx.github.io/PinsetApp/privacy/
 - applicationId and package set to io.github.kstvmx.pinset. Donation link added (About screen, README, project page).
+- No project website: "Project" in About opens the GitHub repository; the privacy policy is PRIVACY_POLICY.md in the repository (docs/ and GitHub Pages removed).

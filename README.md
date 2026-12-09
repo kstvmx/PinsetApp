@@ -1,5 +1,6 @@
 # Pinset
 
+
 Pin any Android system setting to your home screen. Pinset shows the settings Android allows apps to open
 as a simple tree (network, display, sound, battery, apps, security and more) and creates a home-screen shortcut
 with one tap.
@@ -25,7 +26,7 @@ icons from the home screen: remove a shortcut by touching and holding it.
 - `app/` the Android app (Kotlin, Jetpack Compose)
 - `tools/gen_catalog.py` the list of settings: generates `assets/settings_catalog.json` and the `<queries>` block in the manifest
 - `tools/gen_icons.py` generates the category icons
-- `docs/` privacy policy and project page (GitHub Pages)
+- `PRIVACY_POLICY.md` privacy policy (bilingual)
 - `fastlane/metadata/` store listing texts (RuStore, F-Droid)
 
 ## Contributing
@@ -33,7 +34,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). The most useful contribution: verified s
 phone brands (Samsung, Xiaomi, HONOR and others).
 
 ## Security and privacy
-[SECURITY.md](SECURITY.md) · [Privacy policy](docs/privacy.md)
+[SECURITY.md](SECURITY.md) · [Privacy policy](PRIVACY_POLICY.md)
 
 ## Support the author
 Voluntary donation (YooMoney): https://yoomoney.ru/to/410015938738734
