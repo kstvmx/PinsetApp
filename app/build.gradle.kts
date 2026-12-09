@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -5,20 +7,37 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pinset"
-    compileSdk = 35
+    namespace = "io.github.kstvmx.pinset"
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.pinset" // TODO: замените на свой до первой загрузки в Play Console (потом изменить нельзя)
+        applicationId = "io.github.kstvmx.pinset" // имя пакета уникально и после публикации в RuStore не меняется
         minSdk = 21
-        // Google Play требует свежий targetSdk; перед выпуском проверьте актуальное значение
-        targetSdk = 35
+        // API 36 (Android 16): актуальный целевой уровень
+        targetSdk = 36
         versionCode = 1
         versionName = "1.0"
     }
 
+    // Подпись релиза: читается из keystore.properties (файл в .gitignore, образец: keystore.properties.example)
+    val keystoreProps = Properties().apply {
+        val f = rootProject.file("keystore.properties")
+        if (f.exists()) f.inputStream().use { load(it) }
+    }
+    signingConfigs {
+        if (keystoreProps.isNotEmpty()) {
+            create("release") {
+                storeFile = rootProject.file(keystoreProps.getProperty("storeFile"))
+                storePassword = keystoreProps.getProperty("storePassword")
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                keyPassword = keystoreProps.getProperty("keyPassword")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            if (keystoreProps.isNotEmpty()) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

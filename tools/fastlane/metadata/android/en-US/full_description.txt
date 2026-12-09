@@ -1,1 +1,0 @@
-Pinset shows all available Android settings as a simple tree: network, display, sound, battery, apps, security and more. Pin any setting to your home screen with one tap. Quick search, and the app shows which shortcuts are already pinned. Works on Android 5.0 and newer, with no ads, no analytics and no internet access. Collects and shares nothing.

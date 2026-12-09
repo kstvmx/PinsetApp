@@ -27,9 +27,11 @@
     <string name="section_contact">Связь</string>
     <string name="write_author">Написать автору</string>
     <string name="write_author_sub">В письмо добавятся версия приложения и модель устройства</string>
-    <string name="project_page">Страница проекта и поддержка</string>
-    <string name="project_page_sub">Новости, отзывы, поддержка автора</string>
-    <string name="rate">Оценить в Google Play</string>
+    <string name="project_page">Страница проекта (GitHub)</string>
+    <string name="project_page_sub">Исходный код, обсуждения и отзывы</string>
+    <string name="donate">Поддержать автора</string>
+    <string name="donate_sub">Добровольный донат, откроется в браузере</string>
+    <string name="rate">Оценить в RuStore</string>
     <string name="share">Поделиться Pinset</string>
     <string name="share_text">Pinset: ярлыки настроек Android на главном экране. %1$s</string>
     <string name="section_legal">Документы</string>

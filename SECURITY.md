@@ -4,7 +4,7 @@ Only the latest release is supported. / Поддерживается тольк�
 
 Please report vulnerabilities privately, not in public issues:
 - GitHub: Security tab, "Report a vulnerability" (private vulnerability reporting), or
-- email: see the contact in the app, section "About".
+- email: kstvmx@yandex.ru
 
 Пожалуйста, сообщайте об уязвимостях приватно, а не в открытых обсуждениях: через вкладку Security на GitHub
-(«Report a vulnerability») или по почте из раздела «О приложении».
+(«Report a vulnerability») или по почте kstvmx@yandex.ru.

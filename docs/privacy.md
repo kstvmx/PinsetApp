@@ -1,3 +1,9 @@
+---
+layout: default
+title: Privacy policy / Политика конфиденциальности
+permalink: /privacy/
+---
+
 # Privacy policy
 
 **Pinset** does not collect, store, transmit or sell any personal data.
@@ -7,11 +13,11 @@
 - The app does not read your settings values, contacts, files, location or other data.
 - It only opens standard system settings screens and, on your command, creates a shortcut on your home screen.
 - App data backup is disabled; there is nothing to back up.
-- Links in the About screen (email, project page, Google Play) open in other apps. Pinset itself sends nothing.
+- Links in the About screen (email, project page, RuStore) open in other apps. Pinset itself sends nothing.
   The email to the author is shown to you and can be edited before sending.
 
-Contact: <email>  
-Effective date: <date>
+Contact: kstvmx@yandex.ru  
+Effective date: December 9, 2026
 
 ---
 
@@ -24,8 +30,8 @@ Effective date: <date>
 - Приложение не читает значения ваших настроек, контакты, файлы, геолокацию и другие данные.
 - Оно лишь открывает стандартные экраны системных настроек и по вашей команде создаёт ярлык на главном экране.
 - Резервное копирование данных приложения отключено; сохранять нечего.
-- Ссылки в разделе «О приложении» (почта, страница проекта, Google Play) открываются в других приложениях.
+- Ссылки в разделе «О приложении» (почта, страница проекта, RuStore) открываются в других приложениях.
   Pinset сам ничего не отправляет. Письмо автору вы видите и можете изменить перед отправкой.
 
-Контакт: <email>  
-Дата вступления в силу: <дата>
+Контакт: kstvmx@yandex.ru  
+Дата вступления в силу: 9 декабря 2026
